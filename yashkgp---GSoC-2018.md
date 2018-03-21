@@ -15,7 +15,7 @@
 * **Chat handle**: yashkgp 
 * **Github id**: [yashkgp](https://github.com/yashkgp)  
 * **Email**: [yashjainjain1704@gmail.com](mailto:yashjainjain1704@gmail.com)   
-* **Blog**: [medium/@yashjainjain1704](https://medium.com/@yashjainjain1704)
+* **Blog**: [medium/@yashjainjain1704](https://medium.m/@yashjainjain1704)
 ### Education
 ---
 * **University**: [Indian Institute of Technology, Kharagpur](http://www.iitkgp.ac.in/)   
