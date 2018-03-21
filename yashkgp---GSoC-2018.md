@@ -7,6 +7,7 @@
 ##### Mentors : [Stuart Mumford](http://github.com/Cadair), [David Pérez-Suárez](http://github.com/dpshelio), [Will Barnes](http://github.com/wtbarnes)
 ---
 ## About me
+---
 ### Contact Information
 ---
 * **Name**: Yash Jain
