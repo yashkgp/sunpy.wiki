@@ -226,7 +226,8 @@ This function will allow users to download a newer version of file from a totall
 #### Usage
  ```python
  with remote_data_manager.replace_file(remote_url='http://myserver/file1.fits',
-                                      shasum='1862354754121',file_name='stuartsfile'):
+                                       shasum='1862354754121',
+                                       file_name='stuartsfile'):
     myfunction()
 ```
 This will download a new version of the  file from  a different  url , validate the downloaded file with the user provided SHA hash and add it to cache. `replace_file` will also change `current_version` in the cache database to point to the newly downloaded file, so when `get` function is called inside `myfunction`, it returns the path to the newly downloaded file. At last, after `myfunction` is executed, `replace_file` will again change `current_version` to default.
