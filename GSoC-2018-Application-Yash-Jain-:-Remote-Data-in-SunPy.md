@@ -256,8 +256,8 @@ hash_or_filename : str or None
 ```
 ( Utility functions are greatly inspired by AstroPy's `data` module.)
 Functionality of each utility function is aptly explained in the string docs.
-Helper functions like `compute_hash` will be directly imported from AstroPy's Data Module .
-If time permits , I will be implementing a few more utility functions. 
+Helper functions like `compute_hash` will be directly imported from AstroPy's data Module .
+If time permits, I will be implementing a few more utility functions. 
 
 ## Timeline 
 ---
@@ -280,15 +280,15 @@ Apart from below mentioned timeline I will also write blogs weekly , so that men
 * **Week 1 and Week 2 (May 14 -May 27)**
     + Discuss with the mentors and finalize the structure of cache database.
     + Implement `require` function (a basic cache and download system) along with all the  helper functions needed.
-    + Document and write tests for `require` function.
+    + Write tests and documentation for `require` function.
 
 * **Week 3 (May 28 - June 4)**
     + Implement `get` function.
     + Write tests and documentation for `get` function.
 * **Week 4 (June 5 - June 11)** 
-    +  Add any missing test cases and bug fixing.
+    +  Add any missing test cases and fix bugs(if any).
     +  Send a PR for review .
-    + It is not necessary that everything goes as planned out and there might be unavoidable delays due to a nasty bug hidden from eyesight.This week is kept as buffer period. 
+    + It is not necessary that everything goes as planned out and there might be unavoidable delays due to a nasty bug hidden from eyesight.Therefore ,this week is kept as a buffer. 
 + **Evaluation 1 (June 11 - June 15)**
     + Refine the work done so far.
     + Address the requested changes( if any ) in the previously mentioned PR. 
@@ -300,12 +300,12 @@ Apart from below mentioned timeline I will also write blogs weekly , so that men
     + Fix Bug (if any )
 + **Week 4 (June 29 - July 8)**
     + This week is kept as a buffer to complete any left-over in the previous periods 
-    + Send a PR for review .
+    + Update the previously opened PR.
     + Clean the code.
 
 + **Evaluation 2 (July 9 -July 13)**
     + Refine the work done so far.
-    + Address the requested changes( if any ) in the previously mentioned PR.
+    + Address the requested changes( if any ) in the previously opened PR.
     
 + **Week 1 (July 14 -July 21)** 
     +  Implement utility functions
@@ -315,13 +315,15 @@ Apart from below mentioned timeline I will also write blogs weekly , so that men
         + Download a file from a remote server .
         + Replace a file if the data changes on remote server.
         + Replace a file with file from a totally different server.
+
     + Write Examples for utility functions 
-    + Send PR for review .
+    + Update the previously opened PR.
 + **Week 4 (August 6- August 14)**
     +   See to if there exist any bugs that was not addressable before. Any pending work or issues will be addressed to during this time
     +   Solve merge Conflicts
     +   Solve PEP8 Issues
-    +   Get all the previous PRs merged.
+    +   Address the requested changes( if any ) in the previously opened PR. 
+    +   Get  the PRs merged.
 ### Software Packages to be used : 
 **Language** : Python
 
