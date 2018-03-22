@@ -155,14 +155,16 @@ filename : str
 Returns
 -------
 local_path : str
-    returns the local path to the current_version of the filename, whose name is determined by the it's SHA hash.
+    returns the local path to the current_version of the filename,
+    whose name is determined by the it's SHA hash.
 """
 ```
 This function will search for the filename argument in the cache and will return the local path to the current_version of the filename .
 #### Usage
 Define a function that needs remote data :
 ```python
-@remote_data_manager.require(remote_url='https://server1/file1.fits',mirror_urls=['http://server2/file1.fits'], 
+@remote_data_manager.require(remote_url='https://server1/file1.fits',
+                             mirror_urls=['http://server2/file1.fits'], 
                              shasum='1245645343545343',file_name = 'stuartsfile')
 def myfunction():
     filename = remote_data_manager.get('stuartsfile')
