@@ -317,7 +317,7 @@ Coding Begins
 ---
  **Phase 1 Evaluation**
 ---
-    + Address the requested changes( if any ) in the previously mentioned PR. 
+  
 + **Week 6 and Week 7 (June 18 - July 1)**
     + Discuss with mentors how the above-proposed API for overriding downloaded data can be improved to make it more robust and user-friendly.
     + Address the requested changes( if any ) in the previously mentioned PR.
