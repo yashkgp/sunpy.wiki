@@ -100,7 +100,7 @@ OSError
 
 """ 
 ```
-This function will work as a decorator and will have the following functionalities:-
+This function will be implemented as a decorator and will have the following functionalities:-
 + It will accept remote_url as an argument and download the file  from the `remote_url`
 + If there is a problem with the `remote_url` , it will use the `mirror_urls` to download the file.
 + It will also cache the downloaded data and add the function’s name to the cache.
@@ -156,7 +156,7 @@ Returns
 -------
 local_path : str
     returns the local path to the current_version of the filename,
-    whose name is determined by it's SHA hash.
+    whose name is determined by its SHA hash.
 """
 ```
 This function will search for the filename argument in the cache and will return the local path to the current_version of the filename .
