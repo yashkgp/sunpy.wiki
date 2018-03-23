@@ -277,8 +277,7 @@ hash_or_filename : str or None
 The functionality of each utility function is aptly explained in the string docs.
 Helper functions like `compute_hash`, `get_free_space_in_dir` will be directly imported from AstroPy's data Module. 
 
-Now, to maintain integrity of the data stored in cache database , cache directory must be locked before writing. For this, wrapper functions for `_acquire_download_cache_lock` ,`_release_download_cache_lock` functions of
-AstroPy's data will be written,such that these functions can now also be used with the proposed caching mechanism.     
+Now, to maintain the integrity of the data stored in cache database, cache directory must be locked before writing. For this, wrapper functions will be written around AstroPy's `_acquire_download_cache_lock`,`_release_download_cache_lock`. This will provide a way to lock cache directory before writing.     
 
 ## Timeline 
 ---
@@ -292,8 +291,8 @@ Apart from below mentioned timeline, I will also write blogs weekly, so that men
     + Continue working on SunPy issues and open new Pull Requests on GitHub. Read information/documentation related to the project.
     
 * **Community bonding period (23 April - 13 May)**
-    + Read the documentation and get more familiar with the code base(especially modules which uses remote data).
-    + Get familiar with JSON, pytest, urllib, decorators, context managers .
+    + Read the documentation and get more familiar with the code base(especially modules which use remote data).
+    + Get familiar with JSON, pytest, urllib, decorators, context managers.
     + Read code and get more familiar with the downloading and caching mechanism used by AstroPy's `download_file` and try to get an idea of what challenges could possibly arise while implementing the new caching mechanism.
     + Thoroughly discuss with mentors the changes (if any) they want in above-proposed API and get a final idea of how to approach the project.
 
@@ -347,12 +346,12 @@ Coding Begins
     + Write Examples for utility functions 
     + Update the previously opened PR.
 + **Week 13 (August 6- August 14)**
-    +   See  if there exist any bugs that were not addressable before. Any pending work or issues will be addressed to during this time
+    + See if there exist any bugs that were not addressable before. Any pending work or issues will be addressed to during this time
     +   Solve merge Conflicts
-    +   Complete left over documentation(both user and developer).
+    +   Complete leftover documentation(both user and developer).
     +   Solve PEP8 Issues
     +   Address the requested changes( if any ) in the previously opened PR. 
-    +   Get the PRs merged.
+    +   Get the PR merged into the master branch.
 
 ### Software Packages to be used : 
 **Language** : Python
